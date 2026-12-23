@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MailMart - Premium Gmail Store</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            padding: 30px 15px;
+            background: linear-gradient(135deg, #1a73e8, #0d47a1);
+            color: #fff;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+        header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+            text-align: center;
+            transition: transform 0.2s ease;
+            border: 1px solid #e5e7eb;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+        }
+        .card h3 {
+            font-size: 1.25rem;
+            color: #1a73e8;
+            margin-bottom: 10px;
+        }
+        .price {
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: #111;
+            margin: 12px 0;
+        }
+        .features {
+            list-style: none;
+            font-size: 0.92rem;
+            color: #555;
+            margin-bottom: 18px;
+        }
+        .features li {
+            margin: 6px 0;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #1a73e8;
+            color: #fff;
+            padding: 10px 22px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+        .btn:hover {
+            background-color: #1557b0;
+        }
+        .payment-section {
+            background: #fff;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+            border: 2px solid #f0b90b;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .payment-section h2 {
+            color: #222;
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+        .badge {
+            display: inline-block;
+            background: #f0b90b;
+            color: #111;
+            font-weight: bold;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 12px;
+        }
+        .wallet-box {
+            background: #f8f9fa;
+            border: 1px dashed #ccc;
+            padding: 12px;
+            border-radius: 8px;
+            font-family: monospace;
+            font-size: 0.95rem;
+            word-break: break-all;
+            margin: 12px auto;
+            max-width: 550px;
+            color: #111;
+        }
+        .copy-btn {
+            background: #f0b90b;
+            color: #111;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+        .copy-btn:hover {
+            background: #d9a506;
+        }
+        .note {
+            margin-top: 12px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+        footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #777;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>MailMart Store</h1>
+        <p>Fast Delivery • Verified Quality • 24/7 Support</p>
+    </header>
+
+    <section class="products">
+        <div class="card">
+            <h3>Fresh Gmail Account</h3>
+            <div class="price">$0.50</div>
+            <ul class="features">
+                <li>100% Fresh & Unique IP</li>
+                <li>Recovery Mail Included</li>
+                <li>Instant Replacement Warranty</li>
+            </ul>
+            <a href="#payment" class="btn">Buy Now</a>
+        </div>
+
+        <div class="card">
+            <h3>2FA Enabled Gmail</h3>
+            <div class="price">$0.80</div>
+            <ul class="features">
+                <li>2-Step Verification (2FA) Active</li>
+                <li>Full Mail Access + Backup Codes</li>
+                <li>High Trust Score</li>
+            </ul>
+            <a href="#payment" class="btn">Buy Now</a>
+        </div>
+
+        <div class="card">
+            <h3>Aged Gmail (Mailbox)</h3>
+            <div class="price">$1.50</div>
+            <ul class="features">
+                <li>Old & Aged Account</li>
+                <li>Phone Verified & Clean History</li>
+                <li>Ready for Business / Ads</li>
+            </ul>
+            <a href="#payment" class="btn">Buy Now</a>
+        </div>
+    </section>
+
+    <section id="payment" class="payment-section">
+        <span class="badge">Binance Pay / Crypto</span>
+        <h2>Payment Method: USDT (TRC20)</h2>
+        <p>Send the exact amount to the TRC20 wallet address below:</p>
+        
+        <div class="wallet-box" id="walletAddress">YOUR_BINANCE_TRC20_WALLET_ADDRESS_HERE</div>
+        <button class="copy-btn" onclick="copyWallet()">Copy TRC20 Address</button>
+
+        <p class="note">After completing the payment, send your <strong>Transaction ID (TxID)</strong> and selected package to our Telegram or WhatsApp for instant delivery.</p>
+    </section>
+
+    <footer>
+        &copy; 2026 MailMart. All rights reserved.
+    </footer>
+</div>
+
+<script>
+    function copyWallet() {
+        const walletText = document.getElementById("walletAddress").innerText;
+        navigator.clipboard.writeText(walletText).then(() => {
+            alert("TRC20 Wallet Address copied!");
+        }).catch(() => {
+            alert("Failed to copy. Please copy manually.");
+        });
+    }
+</script>
+
+</body>
+</html>
